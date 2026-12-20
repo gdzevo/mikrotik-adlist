@@ -1,4 +1,4 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_71.txt
 ! Version: 1.0.0.12
-! Last modified: 2026-12-13T20:43:14.759Z
+! Last modified: 2026-12-20T11:28:23.861Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
