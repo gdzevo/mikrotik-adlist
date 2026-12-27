@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_25.txt
 ! Version: 1.0.15.90
-! Last modified: 2026-12-20T11:28:12.619Z
+! Last modified: 2026-12-27T12:26:03.959Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 media.by.camp
 0.0.0.0 tblcontent.com
